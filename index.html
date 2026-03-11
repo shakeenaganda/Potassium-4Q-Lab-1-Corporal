@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <title>Haven's Paradise</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Shakeenaganda">
+    </head>
+    <body>
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm()">
+            <h2>Hey there! What's your name?</h2>
+            <label for="buyer">Name</label>
+            <input type text="text" name="buyer" id="buyer" required>
+
+            <h2>Welcome! My name's Shakeena and this is my store Haven's Paradise where we only offer the best food you'll ever see.</h2>
+            <h3>I recommend you buy our best seller which are the double cheeseburger and strawberry frappucino.</h3>
+            <h3>Items:</h3>
+            <h3>double cheeseburger: P1</h3>
+            <h3>strawberry frappucino: P1</h3>
+            <h3>What would you like to purchase?</h3>
+
+            <label for="item1">Double cheeseburger:</label>
+            <input type="number" name="item1" id="item1" required>
+            <br><br>
+
+            <label for="item2">Strawberry frap:</label>
+            <input type="number" name="item2" id="item2" required>
+            <br><br>
+
+            <label for="money">How much money do you have?</label>
+            <input type="number" name="money" id="money" min="0" required step="0.01">
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </body>
+    </html>
